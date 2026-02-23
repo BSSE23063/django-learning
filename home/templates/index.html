@@ -1,0 +1,31 @@
+<html>
+
+<head>
+    <title>Home</title> 
+    
+</head>
+
+<body>
+    <h1>Welcome to Home Page</h1>
+    <p>This is the home page of our Django application.</p>
+
+  <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Course</th>
+        </tr>
+
+        {% for student in students %}
+        <tr>
+            <td>{{ student.name }}</td>
+            <td>{{ student.age }}</td>
+            <td>{{ student.course }}</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+</body>
+
+</html>
